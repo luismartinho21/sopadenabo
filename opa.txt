@@ -1,0 +1,32 @@
+[1mdiff --git a/sopa.txt b/sopa.txt[m
+[1mindex 54722e6..3369750 100644[m
+[1m--- a/sopa.txt[m
+[1m+++ b/sopa.txt[m
+[36m@@ -1,4 +1,24 @@[m
+ Ingredientes:[m
+ 2 cabeças de nabo com rama;[m
+ 2 batatas médias;[m
+[31m-1 cebola média;[m
+\ No newline at end of file[m
+[32m+[m[32m1 cebola média;[m
+[32m+[m
+[32m+[m
+[32m+[m
+[32m+[m[32m---------------------/-----------/--------------------------------------/-----------/-----------------[m
+[32m+[m
+[32m+[m[32mPreparação:[m
+[32m+[m[32mLavar bem os nabos e separa as cabeças da rama.[m
+[32m+[m[32mDescasca os nabos e corta em cubos.[m
+[32m+[m[32mCorta a rama em juliana e reserva.[m
+[32m+[m[32mColoca as batatas,[m
+[32m+[m[32ma cebola e as cabeças de nabo numa panela ao lume,[m
+[32m+[m[32mcom um pouco de água.[m
+[32m+[m[32mDeixa cozinhar.[m
+[32m+[m[32mCom o auxílio de uma varinha mágica reduz tudo a puré.[m
+[32m+[m[32mAcrescenta um pouco de água se necessário.[m
+[32m+[m[32mRega a sopa de nabo com um fio de azeite,[m
+[32m+[m[32mtempera com sal e acrescenta a rama de nabo,[m
+[32m+[m[32mpreviamente cortada.[m
+[32m+[m[32mDeixa levantar fervura e cozinha por cerca de 10 minutos em lume brando.[m
+[32m+[m[32mRetira do lume e serve de imediato.[m
+\ No newline at end of file[m
